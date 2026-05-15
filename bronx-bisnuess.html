@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Bronx's Trash Can Restoration</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: 'Georgia', serif;
+        background-color: #c8a898;
+        color: #20394c;
+      }
+      .hero {
+        background-color: white;
+        padding: 80px 40px;
+        text-align: center;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .hero h1 {
+        font-size: 80px;
+        color: #00aeae;
+        font-weight: 300;
+        letter-spacing: -2px;
+        line-height: 1.1;
+      }
+      .hero p {
+        font-size: 20px;
+        color: #056a89;
+      }
+      .youtube {
+        background-color: #0a1628;
+        padding: 60px 40px;
+        text-align: center;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: white;
+      }
+      .youtube h2 {
+        font-size: 36px;
+        color: #00aeae;
+      }
+      video {
+        border-radius: 20px;
+        box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+      }
+      .pricing {
+        background-color: #c8a898;
+        padding: 60px 40px;
+        text-align: center;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .pricing h2 {
+        font-size: 36px;
+        color: #20394c;
+      }
+      .contact {
+        background-color: #20394c;
+        padding: 60px 40px;
+        text-align: center;
+        color: white;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .contact h2 {
+        font-size: 36px;
+        color: #00aeae;
+      }
+      .contact a {
+        color: #c8a898;
+        text-decoration: none;
+      }
+      .contact a:hover {
+        color: white;
+      }
+      .map {
+  background-color: #a0c9ff;
+  padding: 60px 40px;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #20394c;
+}
+
+.map h2 {
+  font-size: 36px;
+  color: #20394c;
+}
+    </style>
+  </head>
+  <body>
+    <div class="hero">
+      <h1>Bronx's Trash Can Restoration</h1>
+      <p>cheap and effective pressure washing in Delray Beach & North Boca Raton</p>
+    </div>
+    <div class="youtube fade-in">
+      <h2>Watch our Work</h2>
+      <video width="250" height="500" controls>
+        <source src="video.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="pricing fade-in">
+      <h2>Pricing</h2>
+      <h3>Basic Wash — $25</h3>
+      <h3>Monthly Plan — $65</h3>
+      <p>You schedule and I come 3 times a week.</p>
+      <p>$10 less than 3 separate schedules!</p>
+      <h3>Lid Replacement — $60</h3>
+      <p>it is a service (i get the city to call it in for you)</p>
+    </div>
+    <div class="contact fade-in">
+      <h2>Get In Touch</h2>
+      <p>📱 Text us: <a href="sms:7604504321">(760) 450-4321</a></p>
+      <p>📧 Email us: <a href="mailto:brobarn36@gmail.com">brobarn36@gmail.com</a></p>
+    </div>
+    <div class="map fade-in">
+  <h2>Our Service Area</h2>
+  <p>Serving Delray Beach & North Boca Raton</p>
+ <img src="map.jpg" width="800" style="border-radius: 20px;">
+</div>
+    <script>
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0) scale(1)';
+          }
+        });
+      }, { threshold: 0.2 });
+
+      document.querySelectorAll('.fade-in').forEach((el) => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(150px) scale(0.85)';
+        el.style.transition = 'opacity 2s ease, transform 2s ease';
+        observer.observe(el);
+      });
+    </script>
+    
+  </body>
+</html>
